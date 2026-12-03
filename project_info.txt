@@ -1,0 +1,4 @@
+Project: Student Marks Calculator
+Language: C
+Purpose: Calculate total marks,
+percentage and grade.
