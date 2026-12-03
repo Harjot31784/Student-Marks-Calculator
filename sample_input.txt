@@ -1,0 +1,10 @@
+Student Marks Calculator
+Sample Input:
+
+Subject 1: 85
+Subject 2: 90
+Subject 3: 80
+
+Expected Total: 255
+Expected Percentage: 85
+Expected Grade: B
